@@ -15,6 +15,8 @@ On the owner's laptop Node is not on PATH. In Git Bash, first run `export PATH="
 - `scripts/data/`: `config` (URLs, seasons), `download`, `transform` (CSV to our shapes, validation), `store` (files), `pipeline` (safety rules), `refresh` (entry point)
 - `public/data/`: `meta.json` and `{season}/games|team-games|players|player-games.json`. Written by the script. Never edit by hand
 - `src/lib/`: types and calculations shared by the site, script and tests
+- `src/pages/`, `src/components/`: what visitors see. `src/lib/format.ts` has the date and number helpers
+- `.github/workflows/daily.yml`: daily refresh, and publish on every push to `main`. Explained in `docs/daily-refresh.md`
 - `tests/`: `acceptance` checks real saved data; the others use made-up data
 - `.wiki/`: decisions, data notes and lessons. `docs/prompts/`: the original request
 

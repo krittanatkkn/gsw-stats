@@ -23,6 +23,12 @@ summary: "What each phase taught us, so we do not learn it twice."
 - **A stale source hides its own staleness.** Compare against the clock, not against the source's status.
 - **Check the prompt copy before publishing.** The original request contained a private sheet link.
 
+## Phase 2, 2026-12-28
+
+- **VS Code can open the folder as `c:` instead of `C:`.** Vitest then loads itself twice and every test file fails with "reading 'config'". `scripts/test.ts` starts it from the real folder name.
+- **The next game is not the first one without a result.** A game that has started stays "scheduled" until the source updates, so compare tip-off with the clock.
+- **Look at the screenshots, not only the checks.** The automatic checks missed a strip 5 px too wide and a stray line under the chart.
+
 ## See Also
 
 - [[data-traps|Data traps]] ([Data traps](../concepts/data-traps.md)) — the full list

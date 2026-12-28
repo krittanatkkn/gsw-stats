@@ -38,6 +38,17 @@ summary: "Choices made so far, with reasons. Newest phase last."
 | All seasons succeed or nothing is written | The site never shows a half-updated state |
 | No ESLint yet | typescript-eslint did not support TypeScript 7. Strict type checks cover the basics |
 
+## Phase 2, 2026-12-28
+
+| Decision | Reason |
+|---|---|
+| Team leaders need half of the team's games | The NBA's 70% rule would hide Stephen Curry, who had played 18 of 31. The page states the rule. Approved by the owner |
+| Every push to `main` publishes, without downloading new results | The owner's choice. A change can go live even when the source is down |
+| A missing value means no leader is named | Skipping the player could name the wrong one |
+| Points chart is two lines, opponent gray and dashed | The Warriors are the subject, and dashes work without color |
+| ECharts draws SVG and loads after the numbers | Colors follow light and dark mode through CSS, and the page appears sooner |
+| The phase filter appears only when a second phase exists | No empty choices during the regular season |
+
 ## See Also
 
 - [[refresh-safety|Refresh safety]] ([Refresh safety](../concepts/refresh-safety.md)) — the data rules in detail
