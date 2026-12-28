@@ -1,7 +1,7 @@
 {
   "name": "gsw-stats",
   "private": true,
-  "version": "0.0.1",
+  "version": "0.1.0",
   "type": "module",
   "engines": {
     "node": ">=24"
@@ -12,9 +12,10 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "data": "node scripts/data/refresh.ts",
-    "test": "vitest run"
+    "test": "node scripts/test.ts"
   },
   "dependencies": {
+    "echarts": "^6.1.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

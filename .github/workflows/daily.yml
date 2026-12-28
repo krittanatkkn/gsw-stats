@@ -1,0 +1,69 @@
+# Every day: refreshes the data, tests it, saves it if it changed, then publishes the site.
+# After a merge or any other push to main: tests and publishes, using the data already saved.
+# All in one workflow, because a commit made with the built-in token does not start other workflows.
+# How to start it by hand, and how to switch it back on each October: docs/daily-refresh.md
+name: Refresh and publish
+
+on:
+  schedule:
+    - cron: '47 17 * * *' # 17:47 UTC, after the source usually finishes
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions: {}
+
+# Never run two at once: both would try to save the data.
+concurrency:
+  group: refresh-and-publish
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # the newest version, even if this run had to wait for another one
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - name: Refresh the data
+        if: github.event_name != 'push' # so a change can go live even when the source is down
+        run: npm run data
+      - name: Test
+        run: npm test
+      - name: Save the data if it changed
+        run: |
+          git add public/data
+          if git diff --cached --quiet; then
+            echo "No new results."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update results"
+          git push
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
