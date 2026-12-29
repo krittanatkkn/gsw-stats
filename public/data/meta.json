@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T09:04:07.342Z",
+  "updatedAt": "2026-12-29T01:18:16.071Z",
   "currentSeason": 2027,
-  "latestGameDate": "2026-12-25",
+  "latestGameDate": "2026-12-27",
   "source": {
     "name": "SportsDataverse",
     "url": "https://github.com/sportsdataverse/sportsdataverse-data",
@@ -18,8 +18,8 @@
     {
       "season": 2027,
       "label": "2026-27",
-      "finalGames": 31,
-      "latestGameDate": "2026-12-25",
+      "finalGames": 32,
+      "latestGameDate": "2026-12-27",
       "missingBoxScores": []
     }
   ]
