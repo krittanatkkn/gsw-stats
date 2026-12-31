@@ -390,5 +390,15 @@
 {"gameId":"401910209","playerId":"4897449","starter":false,"min":21,"plusMinus":5,"pts":0,"fgm":0,"fga":1,"tpm":0,"tpa":0,"ftm":0,"fta":0,"oreb":1,"dreb":3,"reb":4,"ast":0,"stl":2,"blk":0,"tov":1,"pf":2},
 {"gameId":"401910209","playerId":"3134903","starter":false,"min":16,"plusMinus":4,"pts":6,"fgm":3,"fga":3,"tpm":0,"tpa":0,"ftm":0,"fta":0,"oreb":0,"dreb":2,"reb":2,"ast":1,"stl":1,"blk":0,"tov":0,"pf":1},
 {"gameId":"401910209","playerId":"4397040","starter":false,"min":22,"plusMinus":24,"pts":34,"fgm":9,"fga":15,"tpm":3,"tpa":5,"ftm":13,"fta":15,"oreb":1,"dreb":4,"reb":5,"ast":5,"stl":0,"blk":0,"tov":2,"pf":3},
-{"gameId":"401910209","playerId":"4433149","starter":false,"min":6,"plusMinus":7,"pts":0,"fgm":0,"fga":2,"tpm":0,"tpa":1,"ftm":0,"fta":0,"oreb":0,"dreb":1,"reb":1,"ast":2,"stl":0,"blk":0,"tov":1,"pf":0}
+{"gameId":"401910209","playerId":"4433149","starter":false,"min":6,"plusMinus":7,"pts":0,"fgm":0,"fga":2,"tpm":0,"tpa":1,"ftm":0,"fta":0,"oreb":0,"dreb":1,"reb":1,"ast":2,"stl":0,"blk":0,"tov":1,"pf":0},
+{"gameId":"401910225","playerId":"4897449","starter":true,"min":26,"plusMinus":1,"pts":4,"fgm":2,"fga":7,"tpm":0,"tpa":1,"ftm":0,"fta":0,"oreb":4,"dreb":4,"reb":8,"ast":2,"stl":0,"blk":0,"tov":2,"pf":1},
+{"gameId":"401910225","playerId":"4997536","starter":true,"min":27,"plusMinus":-13,"pts":16,"fgm":5,"fga":9,"tpm":2,"tpa":4,"ftm":4,"fta":4,"oreb":1,"dreb":4,"reb":5,"ast":3,"stl":0,"blk":0,"tov":2,"pf":5},
+{"gameId":"401910225","playerId":"5175737","starter":true,"min":36,"plusMinus":9,"pts":19,"fgm":6,"fga":11,"tpm":1,"tpa":5,"ftm":6,"fta":9,"oreb":0,"dreb":7,"reb":7,"ast":2,"stl":2,"blk":2,"tov":5,"pf":5},
+{"gameId":"401910225","playerId":"4397886","starter":true,"min":29,"plusMinus":-2,"pts":8,"fgm":4,"fga":10,"tpm":0,"tpa":0,"ftm":0,"fta":0,"oreb":4,"dreb":7,"reb":11,"ast":2,"stl":0,"blk":1,"tov":0,"pf":0},
+{"gameId":"401910225","playerId":"4709138","starter":true,"min":34,"plusMinus":5,"pts":26,"fgm":10,"fga":21,"tpm":6,"tpa":11,"ftm":0,"fta":0,"oreb":2,"dreb":2,"reb":4,"ast":2,"stl":1,"blk":0,"tov":0,"pf":1},
+{"gameId":"401910225","playerId":"2990969","starter":false,"min":22,"plusMinus":0,"pts":10,"fgm":4,"fga":7,"tpm":2,"tpa":3,"ftm":0,"fta":0,"oreb":1,"dreb":4,"reb":5,"ast":1,"stl":0,"blk":0,"tov":3,"pf":5},
+{"gameId":"401910225","playerId":"3213","starter":false,"min":19,"plusMinus":3,"pts":2,"fgm":1,"fga":7,"tpm":0,"tpa":6,"ftm":0,"fta":0,"oreb":1,"dreb":5,"reb":6,"ast":3,"stl":2,"blk":0,"tov":2,"pf":0},
+{"gameId":"401910225","playerId":"4397040","starter":false,"min":23,"plusMinus":2,"pts":18,"fgm":5,"fga":16,"tpm":1,"tpa":5,"ftm":7,"fta":8,"oreb":1,"dreb":1,"reb":2,"ast":3,"stl":0,"blk":0,"tov":0,"pf":1},
+{"gameId":"401910225","playerId":"4433149","starter":false,"min":13,"plusMinus":0,"pts":3,"fgm":0,"fga":3,"tpm":0,"tpa":3,"ftm":3,"fta":3,"oreb":1,"dreb":1,"reb":2,"ast":4,"stl":1,"blk":0,"tov":0,"pf":0},
+{"gameId":"401910225","playerId":"4897262","starter":false,"min":12,"plusMinus":0,"pts":0,"fgm":0,"fga":0,"tpm":0,"tpa":0,"ftm":0,"fta":0,"oreb":0,"dreb":1,"reb":1,"ast":0,"stl":2,"blk":0,"tov":1,"pf":2}
 ]
